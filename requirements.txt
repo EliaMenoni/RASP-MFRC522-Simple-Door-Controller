@@ -1,0 +1,5 @@
+colorzero==2.0
+gpiozero==2.0.1
+mfrc522==0.0.7
+RPi.GPIO==0.7.1
+spidev==3.7
